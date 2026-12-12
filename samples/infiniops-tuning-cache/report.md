@@ -108,3 +108,4 @@ g++ -std=c++17 -O0 -o harness harness.cc stub/rt_stub.cc <InfiniOps>/src/tuning.
 ## 七、上游互动
 
 - 2026-12-12：已向 InfiniTensor/InfiniOps 提交 issue #1077（附红队实测结果与复现脚本链接，建议条目级完整性校验、溯源台账、并发合并、加载时存在性校验四层加固）。跟踪响应中，维护者修复后复测更新本报告。
+- 2026-12-12：在 issue #1077 跟帖提交正确性闸提案（[评论](https://github.com/InfiniTensor/InfiniOps/issues/1077#issuecomment-7641919476)）：调优回路纯计时选优、假设候选实现全部正确，LLM 生成内核生态下「错但快」会被优先选中并缓存；建议①调优时每个候选跑一次小参考输入与默认实现比对（浮点容差），不过者拒绝；②每条缓存记录加 `verified` 标记，加载时或周期性复验；③`verified` 标记纳入完整性/溯源加固防伪造。已表示可出 PR。
