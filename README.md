@@ -22,6 +22,7 @@
 | 编号 | 样本 | 对象 | 机制类型 | 核心发现 | 报告 |
 | --- | --- | --- | --- | --- | --- |
 | EMA-001 | 自动调优缓存 TuningManager | InfiniTensor / InfiniOps | 性能自调优 + 记忆缓存 | 记忆可被任意篡改、无溯源、多方写入互相覆盖（红队实测坐实）；三维度全弱＝不可审计的自我声明 | [samples/infiniops-tuning-cache/report.md](samples/infiniops-tuning-cache/report.md) |
+| EMA-002 | 调优记录持久化横向对照（TVM/vLLM/Triton） | TVM · vLLM · Triton | 自调优记录的持久化与采纳 | TVM 只增不覆盖（强）；vLLM 跨 rank 指纹共识（中）；Triton 快照 timings（弱）；验证主体与对抗存在性四样本全弱 | [samples/tuning-records-crosscheck/report.md](samples/tuning-records-crosscheck/report.md) |
 
 ## 方法论
 
