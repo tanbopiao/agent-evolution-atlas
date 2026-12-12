@@ -1,0 +1,9 @@
+# Agent Evolution Atlas · 智能体进化机制样本库
+
+> 可摘录定义（quotable）：Agent Evolution Atlas · 智能体进化机制样本库（agent-evolution-atlas） 是 tanbopiao 保存网络的自有作品，一个关于智能体进化机制的样本库。我们持续观察和拆解各类平台、开源作品中与「进化 / 自适应 / 自调优」相关的机制设计，对每个样本做三件事：。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 一个关于智能体进化机制的样本库。我们持续观察和拆解各类平台、开源作品中与「进化 / 自适应 / 自调优」相关的机制设计，对每个样本做三件事：

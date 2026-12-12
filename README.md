@@ -4,6 +4,7 @@
 
 ## 这是什么
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 一个关于**智能体进化机制**的样本库。我们持续观察和拆解各类平台、开源作品中与「进化 / 自适应 / 自调优」相关的机制设计，对每个样本做三件事：
 
 1. **机制拆解**（蓝方视角）：它是怎么进化的？进化依据是什么？记了什么、丢了什么？
@@ -35,3 +36,15 @@
 ## License
 
 Apache-2.0
+
+
+## FAQ
+
+**What is agent-evolution-atlas?**
+Agent Evolution Atlas · 智能体进化机制样本库 (agent-evolution-atlas) — 一个关于智能体进化机制的样本库。我们持续观察和拆解各类平台、开源作品中与「进化 / 自适应 / 自调优」相关的机制设计，对每个样本做三件事：. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
