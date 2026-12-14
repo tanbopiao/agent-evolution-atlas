@@ -24,6 +24,7 @@
 | --- | --- | --- | --- | --- | --- |
 | EMA-001 | 自动调优缓存 TuningManager | InfiniTensor / InfiniOps | 性能自调优 + 记忆缓存 | 记忆可被任意篡改、无溯源、多方写入互相覆盖（红队实测坐实）；三维度全弱＝不可审计的自我声明 | [samples/infiniops-tuning-cache/report.md](samples/infiniops-tuning-cache/report.md) |
 | EMA-002 | 调优记录持久化横向对照（TVM/vLLM/Triton） | TVM · vLLM · Triton | 自调优记录的持久化与采纳 | TVM 只增不覆盖（强）；vLLM 跨 rank 指纹共识（中）；Triton 快照 timings（弱）；验证主体与对抗存在性四样本全弱 | [samples/tuning-records-crosscheck/report.md](samples/tuning-records-crosscheck/report.md) |
+| EMA-003 | 清风卫 AI 自身安全系列（公开资料拆解） | 绿盟科技 NSFOCUS | 闭环防护：拦截样本回流 + 策略基线更新 + 复测闭环 | 首个「设计上承认对抗存在」的样本：回流+复测+独立红队构成行业答案形态；闭源使全部评定停留在宣称层——可审计性本身是信任维度；回流通道即新攻击面 | [samples/nsfocus-qingfengwei/report.md](samples/nsfocus-qingfengwei/report.md) |
 
 ## 方法论
 
