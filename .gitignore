@@ -2,3 +2,4 @@ build/
 *.o
 harness
 harness2
+.nfs*
