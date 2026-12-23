@@ -18,6 +18,15 @@
 - 每个样本报告都附复现步骤，欢迎独立验证。
 - 与特定比赛无关；比赛只是这些研究的副产品。
 
+## Agent 一键接入
+
+```bash
+git clone https://github.com/tanbopiao/agent-evolution-atlas.git && cd agent-evolution-atlas
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
+
 ## 样本索引
 
 | 编号 | 样本 | 对象 | 机制类型 | 核心发现 | 报告 |
